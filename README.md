@@ -1,18 +1,112 @@
-# 💫 About Me:
-👋 Hi, I’m Sonali.<br>Android developer (around 8 years) building clean, scalable apps.<br>Currently working on portfolio projects and preparing for Android opportunities in Korea 🇰🇷<br>⚡ Fun fact: I enjoy turning complex requirements into simple Android architectures.
+# 👋 Hi, I'm Sonali
 
+🚀 Senior Android Developer (7+ years)  
+📍 Based in South Korea 🇰🇷 | Open to Android opportunities  
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/sonali-sulgadle-01b04a118) 
+<br>
 
-# 💻 Tech Stack:
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![Kotlin](https://img.shields.io/badge/kotlin-%237F52FF.svg?style=for-the-badge&logo=kotlin&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=SonaliSulgadle&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=SonaliSulgadle&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=SonaliSulgadle&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+I build **scalable, production-ready Android apps** with a strong focus on architecture, performance, and real-world usability.
 
 ---
-[![](https://visitcount.itsvg.in/api?id=SonaliSulgadle&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Created with GPRM ( https://gprm.itsvg.in ) -->
+
+
+## 🧠 What I Do
+
+- 📱 Build modern Android apps using Kotlin & Jetpack Compose  
+- 🏗 Design scalable systems (MVVM, MVI, Clean Architecture)  
+- 🤖 Integrate AI features into mobile applications  
+- ⚡ Optimize performance, concurrency, and app stability  
+
+---
+
+
+
+## 🚀 Featured Projects
+
+### 🔹 Puri – AI 생활 도우미 앱 (For Foreigners in Korea)
+
+👉 https://github.com/SonaliSulgadle/puri-android  
+
+- Building an AI-powered assistant to help foreigners navigate daily life in Korea  
+- Integrating Gemini AI for **image + text-based queries**  
+- Designing an offline-first guide system for real-world usability  
+- Built on **MVVM + MVI + Clean Architecture**  
+
+**Tech:** Kotlin, Compose, Gemini AI, CameraX, Room  
+
+🚧 *Currently in active development, with plans for Play Store release*
+
+---
+
+### 🔹 Expense Tracker – AI 기반 지출 관리 앱
+
+👉 https://github.com/SonaliSulgadle/expense-tracker-android  
+
+- AI-powered automatic expense categorization  
+- Clean Architecture + MVVM with Hilt DI  
+- Data visualization with Compose  
+
+**Tech:** Kotlin, Compose, Gemini AI, Room, Hilt  
+
+---
+
+### 🔹 CameraFilterEngine
+
+👉 https://github.com/SonaliSulgadle/camera-filter-engine  
+
+- Real-time image processing using CameraX  
+- Multi-threading optimization for performance  
+
+---
+
+### 🔹 TaskManagerPro
+
+👉 https://github.com/SonaliSulgadle/task-manager-pro  
+
+- Firebase-based real-time task management system  
+
+---
+
+### 🔹 QuickNotes+
+
+👉 https://github.com/SonaliSulgadle/quick-notes-plus  
+
+- MVVM-based note-taking app  
+
+---
+
+## 💻 Tech Stack
+
+**Languages**  
+Kotlin, Java  
+
+**Android**  
+Jetpack Compose, Android SDK, ViewModel, Navigation  
+
+**Architecture**  
+MVVM, MVI, Clean Architecture, Modularization  
+
+**Async**  
+Coroutines, Flow  
+
+**Tools**  
+Hilt, Retrofit, Room, Firebase, Git  
+
+---
+
+## 📌 Current Focus
+
+- Building AI-powered Android applications  
+- Exploring on-device + cloud AI integration  
+- Improving app performance and scalability  
+
+---
+
+## 🤝 Let's Connect
+
+- 💼 LinkedIn: https://linkedin.com/in/sonali-sulgadle-01b04a118  
+
+---
+
+⭐ *I enjoy turning complex requirements into simple, scalable Android systems.*
