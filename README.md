@@ -1,7 +1,7 @@
 # 👋 Hi, I'm Sonali
 
 🚀 Senior Android Developer (8 years)  
-📍 Based in India| Open to opportunities in India, South Korea, global teams, and remote roles
+📍 Based in India | Open to opportunities in India, South Korea, global teams, and remote roles
 
 <br>
 
