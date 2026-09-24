@@ -35,7 +35,7 @@ I build **scalable, production-ready Android apps** with a strong focus on archi
 
 **Tech:** Kotlin, Compose, Gemini AI, CameraX, Room  
 
-🚧 *Currently in active development, with plans for Play Store release*
+*Currently in Closed/Beta Testing(Play store)*
 
 ---
 
